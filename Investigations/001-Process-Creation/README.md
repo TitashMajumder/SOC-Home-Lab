@@ -50,7 +50,7 @@ Administrator PowerShell session:
 .\Sysmon64.exe -accepteula -i
 ```
 
-![Sysmon Installation](C:\SOC-Home-Lab\Investigations\001-Process-Creation\Evidence\01-Sysmon-Installation.png.png)
+![Sysmon Installation][C:\SOC-Home-Lab\Investigations\001-Process-Creation\Evidence\01-Sysmon-Installation.png]
 
 Sysmon provides additional endpoint visibility
 by recording process creation and other system
@@ -244,3 +244,5 @@ the observed process was classified as likely
 benign. The exercise provided practical
 experience in fundamental SOC Level 1
 investigation techniques.
+
+[def]: C:\SOC-Home-Lab\Investigations\001-Process-Creation\Evidence\01-Sysmon-Installation.png
