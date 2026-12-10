@@ -137,7 +137,7 @@ The event was independently viewed in Event Viewer under:
 
 `Windows Logs > Security > Filter Current Log > 4625`
 
-![Failed Login Event](Evidence/06-Failed-Login-Event-Viewer.webp)
+![Failed Login Event](Evidence/06-Failed-Login-Event-Viewer.png)
 
 ## 10. Authentication Event Analysis
 
@@ -192,7 +192,7 @@ Select-Object Name, DisplayName, State, ProcessId
 | Display Name | Secondary Logon |
 | State | Running |
 
-![Caller Process Verification](Evidence/07-Caller-Process-Service-Verification.webp)
+![Caller Process Verification](Evidence/07-Caller-Process-Service-Verification.png)
 
 The live process-to-service mapping supported the conclusion that Secondary Logon handled the authentication request. PID reuse remains a limitation of retrospective process correlation.
 
@@ -236,7 +236,7 @@ Start-Process cmd.exe -Credential $validCred
 
 Windows Security events were parsed using their XML representation to extract named authentication fields. Events were filtered for `SOC_Test` and sorted chronologically.
 
-![Authentication Event Correlation](Evidence/11-Authentication-Event-Correlation.webp)
+![Authentication Event Correlation](Evidence/11-Authentication-Event-Correlation.png)
 
 | Time (IST) | Event ID | Account | Source IP | Logon Type | Result |
 |---|---:|---|---|---:|---|
@@ -280,7 +280,7 @@ The script is intended to be stored at `Scripts/Detect-FailedLogins.ps1`.
 
 ## 15. Detection Rule Validation
 
-![Brute Force Detection Alert](Evidence/12-Brute-Force-Detection-Alert.webp)
+![Brute Force Detection Alert](Evidence/12-Brute-Force-Detection-Alert.png)
 
 The script successfully produced the following alert (timestamps normalised to ISO-style local time):
 
