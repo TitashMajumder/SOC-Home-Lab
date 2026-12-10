@@ -370,7 +370,7 @@ net user SOC_Test /delete
 net user SOC_Test
 ```
 
-Cleanup execution has not yet been verified. Existing Security event logs should be preserved.
+![Lab Account Cleanup](Evidence/13-Lab-Account-Cleanup.png)
 
 ## 21. Limitations
 
